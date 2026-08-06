@@ -1,16 +1,43 @@
-## Hi there 👋
+# Привет! Я Эльчин  👋
 
-<!--
-**sed0001/sed0001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Обо мне
 
-Here are some ideas to get you started:
+Я **Fullstack-разработчик** с 20-летним опытом в IT. Начинал с техподдержки и администрирования, дорос до тестирования и автоматизации, а сейчас активно развиваюсь в веб-разработке, работе с API, контейнеризации и внедрении AI-решений. Программирую с помощью AI-ассистентов (вайб-кодинг), что позволяет быстро осваивать новые стеки и эффективно решать задачи любой сложности.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌍 Живу в Москве
+- 💼 Открыт к предложениям о работе (Fullstack / AI-интеграции) и **готов выполнять проекты на фрилансе**
+- 📫 Связаться со мной: [Telegram](https://t.me/Sed0001) | [Email](mailto:sed0001@mail.ru)
+
+---
+
+## Мои технологии
+
+| Категория | Технологии |
+|-----------|------------|
+| **Языки** | Python (продвинутый), Go (базовый), SQL |
+| **Фреймворки** | Flask, FastAPI, aiogram, Django (базово) |
+| **Базы данных** | PostgreSQL, SQLite |
+| **Инструменты** | Docker, Git, GitHub Actions, CI/CD, Makefile |
+| **AI/LLM** | LangChain, ChromaDB, MCP, промпт-инжиниринг, агенты |
+
+---
+
+## Мои проекты
+
+| Проект | Описание |
+|--------|----------|
+| [PDF-generator](https://github.com/sed0001/PDF-generator) | CLI-инструмент для генерации PDF из HTML-шаблонов и данных CSV/JSON |
+| [water-reminder](https://github.com/sed0001/water-reminder) | Телеграм бот напоминалка выпить воды |
+| [Task_bot](https://github.com/sed0001/Task_bot) | Telegram-бот для управления задачами команды |
+| [test_actions](https://github.com/sed0001/test_actions) | Демонстрация CI/CD с GitHub Actions, Docker и деплоем |
+
+---
+
+## Как со мной связаться
+
+- 📱 Telegram: [@Sed0001](https://t.me/Sed0001)
+- 📧 Email: [sed0001@mail.ru](mailto:sed0001@mail.ru)
+
+---
+
+⭐ **Всегда открыт к новым проектам и сотрудничеству!**
