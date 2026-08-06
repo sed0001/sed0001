@@ -10,15 +10,18 @@
 
 ---
 
-## Мои технологии
+## Навыки и технологии
 
 | Категория | Технологии |
 |-----------|------------|
-| **Языки** | Python (продвинутый), Go (базовый), SQL |
-| **Фреймворки** | Flask, FastAPI, aiogram, Django (базово) |
-| **Базы данных** | PostgreSQL, SQLite |
-| **Инструменты** | Docker, Git, GitHub Actions, CI/CD, Makefile |
-| **AI/LLM** | LangChain, ChromaDB, MCP, промпт-инжиниринг, агенты |
+| **Языки и фреймворки** | Python, Go, Flask, FastAPI, aiogram, HTML, CSS, JavaScript |
+| **Базы данных** | PostgreSQL, SQLite, проектирование схем, SQL, DBeaver, pgAdmin |
+| **API и интеграции** | RESTful API, HTTP/JSON, работа с внешними API, webhooks, Postman, Swagger |
+| **Инструменты** | Git, GitHub, Docker, Docker Compose, Makefile, CI/CD (GitHub Actions) |
+| **DevOps и серверы** | VPS (Ubuntu), настройка серверов, SSH, Docker Registry, Watchtower, мониторинг (Loki + Grafana) |
+| **AI и LLM** | Промпт-инжиниринг, цепочки запросов (LangChain), RAG (ChromaDB), создание AI-агентов, MCP (Model Context Protocol), аудит кода с помощью ИИ |
+| **Тестирование и качество** | Ручное и автоматизированное тестирование, составление тест-планов, чек-листов, работа с баг-трекерами (Jira, TestRail) |
+| **Дополнительно** | Способен быстро переключаться между языками, используя AI-ассистентов |
 
 ---
 
