@@ -67,6 +67,7 @@ AI-ассистенты, Telegram-боты, RAG, LangChain, MCP, FastAPI, Docker
 - **Telegram:** [@Sed0001](https://t.me/Sed0001)
 - **Email:** [sed0001@mail.ru](mailto:sed0001@mail.ru)
 - **GitHub:** [github.com/sed0001](https://github.com/sed0001)
+- **Сайт-портфолио:** [craftstudio.run.place](https://craftstudio.run.place)
 
 ---
 
