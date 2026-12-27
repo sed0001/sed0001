@@ -1,75 +1,81 @@
-# Эльчин Наджафли
+# Elchin Najafli
 
-**Python Developer | AI Automation Engineer | FastAPI, Docker, LangChain, RAG, Telegram Bots | 20+ лет в IT**
+**Python Developer | AI Automation Engineer | FastAPI, Docker, LangChain, RAG, Telegram Bots | 20+ years in IT**
 
-Москва · [Telegram](https://t.me/Sed0001) · [Email](mailto:sed0001@mail.ru) · [GitHub](https://github.com/sed0001)
-
----
-
-Python-разработчик и инженер по AI-автоматизации. Помогаю бизнесу убирать рутину: создаю
-**Telegram-ботов, AI-ассистентов и внутренние инструменты** для автоматизации типовых операций —
-от приёма и обработки обращений до генерации документов.
-
-Работаю на стеке **Python (FastAPI, Flask, aiogram), PostgreSQL/SQLite, Docker и CI/CD**.
-Использую **LLM-инструменты (LangChain, RAG, MCP, промпт-инжиниринг)**, чтобы каждое решение
-закрывало конкретную задачу бизнеса, а не было «AI ради AI».
-
-За плечами **20 лет в IT**: от администрирования сетей и поддержки до тестирования и внедрения
-AI-решений. Умею выстраивать процессы, доводить проекты до результата и писать код, который легко
-поддерживать. Быстро осваиваю новые стеки — в том числе с помощью AI-ассистентов, поэтому быстро
-включаюсь в незнакомые проекты.
-
-> **Ищу команду Junior/Middle Python Developer или AI Automation Engineer.** Готов сразу участвовать
-> в реальных задачах и расти под менторством, принося измеримую пользу. Открыт к удалёнке и гибриду (Москва).
+Moscow · [Telegram](https://t.me/Sed0001) · [Email](mailto:sed0001@mail.ru) · [GitHub](https://github.com/sed0001)
 
 ---
 
-## Ключевые навыки
+Python developer and AI automation engineer. I help businesses eliminate routine work by building
+**Telegram bots, AI assistants, and internal tools** that automate everyday operations —
+from intake and processing of requests to document generation.
 
-Название | Технологии
+I work with the stack of **Python (FastAPI, Flask, aiogram), PostgreSQL/SQLite, Docker, and CI/CD**.
+I use **LLM tools (LangChain, RAG, MCP, prompt engineering)** to make sure every solution solves
+a concrete business problem instead of being "AI for AI's sake".
+
+**20 years in IT** behind me: from network administration and support to QA and implementing
+AI solutions. I know how to build processes, see projects through to the result, and write code
+that is easy to maintain. I pick up new stacks quickly — including with the help of AI assistants —
+so I ramp up fast on unfamiliar projects.
+
+> **Looking for a Junior/Middle Python Developer or AI Automation Engineer role.** Ready to contribute
+> to real tasks from day one and grow under mentorship while delivering measurable value. Open to remote
+> and hybrid work (Moscow).
+
+---
+
+## Key Skills
+
+Category | Technologies
 --- | ---
-Языки и фреймворки | Python, Go, FastAPI, Flask, aiogram, asyncio, SQLAlchemy, pandas, HTML, CSS, JavaScript
-AI и LLM | Prompt Engineering, LangChain, LangGraph, RAG (ChromaDB), AI-агенты, MCP, OpenAI, Claude, Gemini
-Базы данных | PostgreSQL, SQLite, Redis, проектирование схем, SQL, DBeaver, pgAdmin
-API и интеграции | REST API, HTTP/JSON, webhooks, Postman, Swagger, Telegram Bot API
-DevOps и серверы | Docker, Docker Compose, Git, GitHub Actions, CI/CD, VPS (Ubuntu), Linux, мониторинг (Loki + Grafana)
-Тестирование и качество | Ручное и автоматизированное тестирование, тест-планы, чек-листы, Jira, TestRail
-
-**SEO-ключевые слова:** Python Developer, AI Automation Engineer, автоматизация бизнес-процессов,
-AI-ассистенты, Telegram-боты, RAG, LangChain, MCP, FastAPI, Docker, PostgreSQL, QA, тестирование.
+Languages & Frameworks | Python, Go, FastAPI, Flask, aiogram, asyncio, SQLAlchemy, pandas, HTML, CSS, JavaScript
+AI & LLM | Prompt Engineering, LangChain, LangGraph, RAG (ChromaDB), AI Agents, MCP, OpenAI, Claude, Gemini, OpenCode (Swarm), Cloudflare Workers AI
+Databases | PostgreSQL, SQLite, Redis, schema design, SQL, DBeaver, pgAdmin
+APIs & Integrations | REST API, HTTP/JSON, webhooks, Postman, Swagger, Telegram Bot API
+DevOps & Servers | Docker, Docker Compose, Git, GitHub Actions, CI/CD, VPS (Ubuntu), Linux, monitoring (Loki + Grafana)
+Testing & Quality | Manual and automated testing, test plans, checklists, Jira, TestRail
 
 ---
 
-## Проекты
+## Open Source Contribution
 
-| Проект | Что сделано | Стек | Результат |
+| Project | What was done | Stack | Result |
 |---|---|---|---|
-| **Spec Reviewer** — [github.com/sed0001/spec-reviewer](https://github.com/sed0001/spec-reviewer) | ИИ-рецензент ТЗ: summary, риски, пробелы, вопросы заказчику, критерии приёмки, confidence; цепочка A→B→C, аудит вызовов, веб-панель | Python, FastAPI, SQLAlchemy, SQLite, LangChain, GenAPI, Docker | 7 эндпоинтов, 10/10 тестовых ТЗ, честная метка needs_review, MIT |
-| **AI Triage Service** — [github.com/sed0001/ai-triage-service](https://github.com/sed0001/ai-triage-service) | ИИ-сервис первичной обработки обращений поддержки: классификация, черновик ответа, уверенность, эскалация | Python, FastAPI, Pydantic v2, SQLite, OpenAI LLM, Docker, pytest | Первичная сортировка и черновики ответов; сложные и неоднозначные случаи эскалируются человеку; полный аудит в БД; фолбэк «если всё сломалось» вместо 500; 47 тестов; README: запуск за 5–10 минут |
-| **PDF-генератор** — [github.com/sed0001/PDF-generator](https://github.com/sed0001/PDF-generator) | CLI-генератор чеков, счетов, накладных из CSV/JSON + HTML-шаблонов | Python, Jinja2, WeasyPrint, pandas | Автоматизация подготовки документов; корректная кириллица; типы данных для расчётов |
-| **Task Bot** — [github.com/sed0001/Task_bot](https://github.com/sed0001/Task_bot) | Telegram-бот управления задачами: добавление, список, выгрузка в CSV | Python, aiogram 3.x, SQLite | Рабочий инструмент для командных задач; БД создаётся автоматически |
-| **test_actions** — [github.com/sed0001/test_actions](https://github.com/sed0001/test_actions) | FastAPI-приложение с полным циклом CI/CD | FastAPI, Docker, GitHub Actions | Автотесты → Docker-образ → ghcr.io → деплой на сервер по SSH |
-| **water-reminder** — [github.com/sed0001/water-reminder](https://github.com/sed0001/water-reminder) | Telegram-бот-напоминание пить воду (каждые 30 мин в 10:00–21:00 МСК) | Python, aiogram 3.x, SQLite | Автономный бот с фоновыми задачами и автогенерацией БД |
+| opencode-swarm — github.com/ZaxbyHub/opencode-swarm | Fixed Cloudflare Workers AI error classification (Issue #4288 / PR #4292): when daily neuron quotas were exhausted, the system treated the error as unhandleable and did not switch to fallback models (fallback_models). Also diagnosed and traced background subagent bugs on Windows (Issue #4313) | OpenCode, Swarm, TypeScript, Cloudflare Workers AI, SQLite, Git | PR accepted and shipped in release v7.208.5; auto-fallback on quota exhaustion works; bug #4313 picked up by the author with priority:high and severity:high labels |
 
 ---
 
-## Что я ищу
+## Projects
 
-- Позиции: **Junior+/Middle Python Developer**, **AI Automation Engineer**, автоматизация бизнес-процессов,
-  внутренние инструменты.
-- Формат: удалёнка / гибрид (Москва).
-- Польза для команды: 20 лет в IT = зрелость в процессах (QA, сети, поддержка); пишу код под задачи
-  продукта, быстро включаюсь в работу и довожу до результата.
+| Project | What was done | Stack | Result |
+|---|---|---|---|
+| **Spec Reviewer** — [github.com/sed0001/spec-reviewer](https://github.com/sed0001/spec-reviewer) | AI spec reviewer: summary, risks, gaps, questions for the client, acceptance criteria, confidence; A→B→C chain, call audit, web dashboard | Python, FastAPI, SQLAlchemy, SQLite, LangChain, GenAPI, Docker | 7 endpoints, 10/10 test specs processed, honest needs_review flag, MIT |
+| **AI Triage Service** — [github.com/sed0001/ai-triage-service](https://github.com/sed0001/ai-triage-service) | AI service for first-line support ticket handling: classification, draft reply, confidence, escalation | Python, FastAPI, Pydantic v2, SQLite, OpenAI LLM, Docker, pytest | First-pass sorting and draft replies; complex and ambiguous cases escalated to a human; full audit trail in DB; "if everything breaks" fallback instead of 500; 47 tests; README: up and running in 5–10 minutes |
+| **PDF Generator** — [github.com/sed0001/PDF-generator](https://github.com/sed0001/PDF-generator) | CLI generator of receipts, invoices, and delivery notes from CSV/JSON + HTML templates | Python, Jinja2, WeasyPrint, pandas | Document preparation automation; correct Cyrillic output; proper data types for calculations |
+| **Task Bot** — [github.com/sed0001/Task_bot](https://github.com/sed0001/Task_bot) | Telegram bot for task management: add tasks, list them, export to CSV | Python, aiogram 3.x, SQLite | Working tool for team tasks; DB created automatically |
+| **test_actions** — [github.com/sed0001/test_actions](https://github.com/sed0001/test_actions) | FastAPI application with a full CI/CD pipeline | FastAPI, Docker, GitHub Actions | Autotests → Docker image → ghcr.io → deploy to server via SSH |
+| **water-reminder** — [github.com/sed0001/water-reminder](https://github.com/sed0001/water-reminder) | Telegram bot reminding you to drink water (every 30 min, 10:00–21:00 MSK) | Python, aiogram 3.x, SQLite | Standalone bot with background jobs and automatic DB generation |
 
 ---
 
-## Контакты
+## What I'm Looking For
+
+- Roles: **Junior+/Middle Python Developer**, **AI Automation Engineer**, business process automation,
+  internal tools.
+- Format: remote / hybrid (Moscow).
+- Value to the team: 20 years in IT = maturity in processes (QA, networks, support); I write code
+  for product tasks, ramp up quickly, and deliver results.
+
+---
+
+## Contacts
 
 - **Telegram:** [@Sed0001](https://t.me/Sed0001)
 - **Email:** [sed0001@mail.ru](mailto:sed0001@mail.ru)
 - **GitHub:** [github.com/sed0001](https://github.com/sed0001)
-- **Сайт-портфолио:** [craftstudio.run.place](https://craftstudio.run.place)
+- **Portfolio site:** [craftstudio.run.place](https://craftstudio.run.place)
 
 ---
 
-Всегда открыт к новым проектам и сотрудничеству.
+Always open to new projects and collaboration.
