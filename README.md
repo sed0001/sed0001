@@ -42,7 +42,8 @@ Testing & Quality | Manual and automated testing, test plans, checklists, Jira, 
 
 | Project | What was done | Stack | Result |
 |---|---|---|---|
-| opencode-swarm — github.com/ZaxbyHub/opencode-swarm | Fixed Cloudflare Workers AI error classification (Issue #4288 / PR #4292): when daily neuron quotas were exhausted, the system treated the error as unhandleable and did not switch to fallback models (fallback_models). Also diagnosed and traced background subagent bugs on Windows (Issue #4313) | OpenCode, Swarm, TypeScript, Cloudflare Workers AI, SQLite, Git | PR accepted and shipped in release v7.208.5; auto-fallback on quota exhaustion works; bug #4313 picked up by the author with priority:high and severity:high labels |
+| **opencode-swarm** — [github.com/ZaxbyHub/opencode-swarm](https://github.com) | **Root-cause analysis & fix specification ([Issue #4288](https://github.com)):** Traced Cloudflare Workers AI daily neuron-quota exhaustion (`provider.unknown` / `do_not_retry`) down to missing regex patterns in `provider-error-classification.ts` and `invocation-failure.ts`, and provided the exact patch specification. | TypeScript, Cloudflare Workers AI, OpenCode, Swarm, Git | Fix merged by the maintainer in [PR #4292](https://github.com) and shipped in release **v7.208.5**; auto-fallback on quota exhaustion works |
+| **opencode-swarm** — [github.com/ZaxbyHub/opencode-swarm](https://github.com) | **Diagnostics & reproduction ([Issue #4313](https://github.com)):** Isolated a Windows background subagent handoff failure using SQLite session stores and `.swarm/` execution ledgers, enabling the maintainer to reproduce and fix the state mismatch. | OpenCode, Swarm, SQLite, Windows, Git | Marked `priority:high` & `severity:high`; fix merged in [PR #4346](https://github.com) and shipped in release **v7.208.7** |
 
 ---
 
